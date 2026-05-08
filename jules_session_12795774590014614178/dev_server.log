@@ -1,0 +1,21 @@
+
+> tmp-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 515ms
+
+○ Compiling / ...
+ HEAD / 200 in 4.7s (next.js: 4.3s, application-code: 352ms)
+ GET / 200 in 144ms (next.js: 13ms, application-code: 131ms)
+ GET / 200 in 77ms (next.js: 4ms, application-code: 73ms)
+ GET /academy 200 in 1816ms (next.js: 1748ms, application-code: 68ms)
+ GET /admin 200 in 1376ms (next.js: 1146ms, application-code: 230ms)
+ GET /admin/dashboard 200 in 1098ms (next.js: 1042ms, application-code: 56ms)
+ GET / 200 in 72ms (next.js: 5ms, application-code: 67ms)
+ GET /academy 200 in 42ms (next.js: 4ms, application-code: 38ms)
+ GET /services 200 in 942ms (next.js: 858ms, application-code: 84ms)
+ GET /admin 200 in 187ms (next.js: 110ms, application-code: 77ms)
+ GET /admin/dashboard 200 in 36ms (next.js: 4ms, application-code: 32ms)

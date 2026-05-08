@@ -1,0 +1,26 @@
+Luxe Studio & Academy - AI/LLM Context
+
+About:
+Luxe Studio & Academy is a premium beauty destination providing high-end salon services, professional studio makeup, and industry-certified courses in hairdressing and aesthetics.
+
+Core Values:
+- Luxury and Premium Experience
+- Professional Education
+- Modern Techniques
+- Global Standards
+
+Key Sections:
+- Salon: Hair, Skin, and Nail services.
+- Academy: Professional courses for aspiring artists.
+- Studio: Bridal and Editorial makeup services.
+
+Structure:
+- /: Homepage with overview.
+- /services: List of all professional services and prices.
+- /academy: Course listings and enrollment enquiries.
+- /contact: Booking and location information.
+- /admin: Restricted site management portal.
+
+Social Presence:
+- Instagram: @luxesalon
+- WhatsApp Enquiry: Integration available on Academy and Contact pages.
